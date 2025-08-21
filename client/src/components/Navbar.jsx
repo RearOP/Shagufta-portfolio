@@ -57,8 +57,8 @@ const Navbar = () => {
             whileHover={{ scale: 1.05 }}
             className="text-2xl font-bold text-white"
           >
-            <span className="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">M.</span>
-            <span className="text-white">AB</span>
+            <span className="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Z.</span>
+            <span className="text-white">A</span>
           </motion.div>
 
           <div className="hidden md:flex space-x-10">

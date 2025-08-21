@@ -131,8 +131,8 @@ const handleSubmit = async (e) => {
                   </div>
                   <div>
                     <h4 className="text-white font-semibold mb-1">Email</h4>
-                    <a href="mailto:nizamabdulbari13@gmail.com" className="text-gray-400 hover:text-cyan-400 transition-colors">
-                      nizamabdulbari13@gmail.com
+                    <a href="mailto:zahrazma01@gmail.com" className="text-gray-400 hover:text-cyan-400 transition-colors">
+                      zahrazma01@gmail.com
                     </a>
                   </div>
                 </div>

@@ -56,9 +56,12 @@ const About = () => {
                   "Crafting digital excellence with timeless elegance"
                 </p>
                 <p>
-                  I'm a 16-year-old Software Engineering student with a passion for creating 
-                  innovative digital solutions. As an INTP personality type, I thrive on 
-                  solving complex problems and building systems that make a difference.
+                 Aspiring Backend Developer with hands-on freelance experience in PHP, Laravel, and 
+ASP.NET MVC. Skilled in delivering real-world web applications using clean code and 
+modern development practices. Proven ability to build scalable, secure solutions—from 
+courier platforms to event management portals—through performance optimizations and 
+seamless API integrations. Eager to contribute to a collaborative team and grow 
+continuously as a developer. 
                 </p>
                 <p>
                   My journey in development started at a young age, and I've since mastered 

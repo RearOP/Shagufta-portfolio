@@ -13,7 +13,7 @@ const Projects = () => {
       category: 'mobile',
       description: 'A comprehensive rental application for various products with secure payment integration and real-time tracking.',
       image: '/images/orrento.jpg',
-      technologies: ['Flutter', 'Firebase', 'Stripe'],
+      technologies: ['Flutter', 'SQL', 'ASP.NET'],
       links: {
         live: '#',
         github: '#'
@@ -25,7 +25,7 @@ const Projects = () => {
       category: 'web',
       description: 'Platform for creating, managing, and promoting events with ticket sales and attendee management.',
       image: '/images/eventure.jpg',
-      technologies: ['React', 'Node.js', 'MongoDB'],
+     technologies: ['ASP.NET', 'C#', 'SQL'],
       links: {
         live: '#',
         github: '#'
@@ -33,23 +33,11 @@ const Projects = () => {
     },
     {
       id: 3,
-      title: 'Ondule Clothing Brand',
+      title: 'Courier Management System',
       category: 'web',
-      description: 'E-commerce platform for a modern clothing brand with product customization and AR try-on features.',
-      image: '/images/ondule.jpg',
-      technologies: ['Next.js', 'Shopify', 'Three.js'],
-      links: {
-        live: '#',
-        github: '#'
-      }
-    },
-    {
-      id: 4,
-      title: 'MogMark Agency',
-      category: 'branding',
-      description: 'Digital marketing agency website with portfolio showcase, service listings, and client management system.',
-      image: '/images/mogmark.jpg',
-      technologies: ['HTML/CSS', 'JavaScript', 'PHP'],
+      description: 'Developed a fully customized courier system with parcel creation, real-time tracking, and status updates',
+      image: '/images/eventure.jpg',
+      technologies: ['PHP', 'MySQL', 'JavaScript'],
       links: {
         live: '#',
         github: '#'
@@ -61,24 +49,13 @@ const Projects = () => {
       category: 'web',
       description: 'Home decor e-commerce platform with interior design consultation and augmented reality preview.',
       image: '/images/decovista.jpg',
-      technologies: ['React', 'Node.js', 'AR.js'],
+      technologies: ['ASP.NET', 'C#', 'SQL'],
       links: {
         live: '#',
         github: '#'
       }
     },
-    {
-      id: 6,
-      title: 'SadarCables',
-      category: 'web',
-      description: 'E-commerce store for electronic cables and accessories with inventory management and order tracking.',
-      image: '/images/sadarcables.jpg',
-      technologies: ['Laravel', 'MySQL', 'Bootstrap'],
-      links: {
-        live: '#',
-        github: '#'
-      }
-    },
+   
   ];
   
   const filters = [

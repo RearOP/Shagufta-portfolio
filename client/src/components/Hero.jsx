@@ -8,12 +8,12 @@ const Hero = () => {
   // Function to handle PDF download
   const handleDownload = () => {
     // Using the correct path to the PDF file in the public folder
-    const pdfUrl = process.env.PUBLIC_URL + '/abdulbari.pdf';
+    const pdfUrl = process.env.PUBLIC_URL + '/zahra-arif.pdf';
     
     // Create a temporary anchor element to trigger download
     const link = document.createElement('a');
     link.href = pdfUrl;
-    // link.download = 'Muhammad-Abdul-Bari-CV.pdf';
+   
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -52,7 +52,7 @@ const Hero = () => {
           >
             <div className="w-24 h-24 rounded-full border border-gray-600/30 flex items-center justify-center bg-gradient-to-br from-gray-900 to-black relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -skew-x-12 animate-shine"></div>
-              <span className="text-white font-bold text-3xl bg-gradient-to-r from-gray-200 to-gray-400 bg-clip-text text-transparent relative z-10">MAB</span>
+              <span className="text-white font-bold text-3xl bg-gradient-to-r from-gray-200 to-gray-400 bg-clip-text text-transparent relative z-10">ZA</span>
             </div>
           </motion.div>
           
@@ -63,12 +63,12 @@ const Hero = () => {
             transition={{ duration: 1, delay: 0.3 }}
           >
             <span className="bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
-              Muhammad
+           Zahra Arif
             </span>
             <br />
-            <span className="bg-gradient-to-r from-gray-300 to-gray-500 bg-clip-text text-transparent font-medium">
+            {/* <span className="bg-gradient-to-r from-gray-300 to-gray-500 bg-clip-text text-transparent font-medium">
               Abdul Bari
-            </span>
+            </span> */}
           </motion.h1>
           
           <motion.div 
