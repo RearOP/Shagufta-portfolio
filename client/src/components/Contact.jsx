@@ -24,7 +24,7 @@ const handleSubmit = async (e) => {
   setIsSubmitting(true);
   
   try {
-    console.log('Sending form data:', formData);
+    // console.log('Sending form data:', formData);
     
     const response = await fetch('http://localhost:5000/api/contact/send', {
       method: 'POST',
@@ -131,8 +131,8 @@ const handleSubmit = async (e) => {
                   </div>
                   <div>
                     <h4 className="text-white font-semibold mb-1">Email</h4>
-                    <a href="mailto:zahrazma01@gmail.com" className="text-gray-400 hover:text-cyan-400 transition-colors">
-                      zahrazma01@gmail.com
+                    <a href="mailto:shagufta2109d@aptechorangi.com" className="text-gray-400 hover:text-cyan-400 transition-colors">
+                      shagufta2109d@aptechorangi.com
                     </a>
                   </div>
                 </div>

@@ -8,7 +8,7 @@ const Hero = () => {
   // Function to handle PDF download
   const handleDownload = () => {
     // Using the correct path to the PDF file in the public folder
-    const pdfUrl = process.env.PUBLIC_URL + '/zahra-arif.pdf';
+    const pdfUrl = process.env.PUBLIC_URL + '/shagufta.pdf';
     
     // Create a temporary anchor element to trigger download
     const link = document.createElement('a');
@@ -52,7 +52,7 @@ const Hero = () => {
           >
             <div className="w-24 h-24 rounded-full border border-gray-600/30 flex items-center justify-center bg-gradient-to-br from-gray-900 to-black relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -skew-x-12 animate-shine"></div>
-              <span className="text-white font-bold text-3xl bg-gradient-to-r from-gray-200 to-gray-400 bg-clip-text text-transparent relative z-10">ZA</span>
+              <span className="text-white font-bold text-3xl bg-gradient-to-r from-gray-200 to-gray-400 bg-clip-text text-transparent relative z-10">SR</span>
             </div>
           </motion.div>
           
@@ -63,12 +63,9 @@ const Hero = () => {
             transition={{ duration: 1, delay: 0.3 }}
           >
             <span className="bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
-           Zahra Arif
+              Shagufta Rajput 
             </span>
             <br />
-            {/* <span className="bg-gradient-to-r from-gray-300 to-gray-500 bg-clip-text text-transparent font-medium">
-              Abdul Bari
-            </span> */}
           </motion.h1>
           
           <motion.div 
@@ -88,14 +85,16 @@ const Hero = () => {
               <div className="w-8 h-px bg-gradient-to-r from-transparent to-gray-600 opacity-60"></div>
               <TypingAnimation
                 strings={[
-                  "Web & App Developer",
-                  "Software Architect",
-                  "Digital Craftsman",
-                  "Visionary Engineer"
+                  "MS.Office Specialist",
+                  "JavaScript Developer",
+                  "PHP Developer",
+                  "Asp.Net Developer",
+                  "WordPress Developer",
+                  "Laravel Developer"
                 ]}
                 typeSpeed={60}
                 backSpeed={40}
-                className="text-gray-300 font-medium bg-gradient-to-r from-gray-200 to-gray-400 bg-clip-text text-transparent"
+                className="text-gray-300  font-medium bg-gradient-to-r from-gray-200 to-gray-400 bg-clip-text text-transparent"
               />
               <div className="w-8 h-px bg-gradient-to-r from-gray-600 to-transparent opacity-60"></div>
             </div>

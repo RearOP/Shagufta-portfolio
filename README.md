@@ -1,4 +1,4 @@
-# Muhammad Abdul Bari - Portfolio Website
+# Shagufta Rajput - Portfolio Website
 
 A stunning, futuristic portfolio website built with the MERN stack.
 

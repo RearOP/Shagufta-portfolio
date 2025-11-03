@@ -18,7 +18,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="text-center md:text-left mb-6 md:mb-0"
           >
-            <h3 className="text-2xl font-bold text-white mb-2">Zahra Arif</h3>
+            <h3 className="text-2xl font-bold text-white mb-2">Shagufta Rajput </h3>
             <p className="text-gray-400">Software Engineer & Developer</p>
           </motion.div>
           
@@ -59,7 +59,7 @@ const Footer = () => {
           className="border-t border-gray-900/30 mt-8 pt-8 text-center"
         >
           <p className="text-gray-500 text-sm">
-            &copy; {currentYear} Zahra Arif. All rights reserved.
+            &copy; {currentYear} Shagufta Rajput . All rights reserved.
           </p>
         </motion.div>
       </div>

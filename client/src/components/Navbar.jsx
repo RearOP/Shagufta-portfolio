@@ -1,12 +1,13 @@
 // components/Navbar.jsx
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
+import { useLocation } from 'react-router-dom';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
-
+  const location = useLocation();
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -40,6 +41,16 @@ const Navbar = () => {
     { name: 'Contact', href: '#contact' },
   ];
 
+
+  const isCreateProjectPage =  location.pathname === '/createProject' || location.pathname === '/manageProjects' || location.pathname.startsWith('/editProject/');
+
+  const getHref = (itemHref) => {
+    if (isCreateProjectPage) {
+      return `/${itemHref}`; // This will create links like /#home, /#about, etc.
+    }
+    return itemHref; // Regular hash links for other pages
+  };
+
   return (
     <motion.nav
       initial={{ y: -100 }}
@@ -57,15 +68,15 @@ const Navbar = () => {
             whileHover={{ scale: 1.05 }}
             className="text-2xl font-bold text-white"
           >
-            <span className="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">Z.</span>
-            <span className="text-white">A</span>
+            <span className="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">S.</span>
+            <span className="text-white">R</span>
           </motion.div>
 
           <div className="hidden md:flex space-x-10">
             {navItems.map((item, index) => (
               <motion.a
                 key={item.name}
-                href={item.href}
+                href={getHref(item.href)}
                 initial={{ opacity: 0, y: -20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
